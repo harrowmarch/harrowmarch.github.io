@@ -1,0 +1,230 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "update-19",
+      "date": "2026-12-26",
+      "kind": "Update",
+      "title": "Rafts, real waves and a new name",
+      "text": "Ash & Bell is called Harrowmarch now. Build a raft and take it out on real waves, knock walls down plank by plank, and mind where you leave a server: out in the open, your body stays behind asleep. Everybody in a shared world needs this update.",
+      "url": "changelog.html#update-19"
+    },
+    {
+      "id": "update-18",
+      "date": "2026-12-26",
+      "kind": "Update",
+      "title": "One you on PC and phone, and a work board for towns",
+      "text": "One code makes your PC and phone the same person, on servers too. In your town, drag people's cards onto the work you want done. Dropped things stay on the floor now, and F11 goes fullscreen. Everybody on a server needs this update.",
+      "url": "changelog.html#update-18"
+    },
+    {
+      "id": "update-17",
+      "date": "2026-12-26",
+      "kind": "Update",
+      "title": "Forge, cook, fish and haggle by hand",
+      "text": "Hammer a blade out at your own anvil and quench it in the bucket. Turn the spit yourself, lean the rod against a running fish, and talk a trader down before you buy. Phones can reel in fish now. Everybody on a server needs this update.",
+      "url": "changelog.html#update-17"
+    },
+    {
+      "id": "update-16",
+      "date": "2026-12-26",
+      "kind": "Update",
+      "title": "Pick locks by hand, and a lighter phone version",
+      "text": "Move the pick with the mouse, a stick or your finger, then turn the lock. Force it and the pick snaps. The easel has better brushes, animals leave real skeletons, and the phone and browser version uses less memory. Everybody on a server needs this update.",
+      "url": "changelog.html#update-16"
+    },
+    {
+      "id": "update-15",
+      "date": "2026-12-25",
+      "kind": "Update",
+      "title": "Tabletop decorating, away sieges and town expansion",
+      "text": "Items sit cleanly on tables and stacks, swords hang upright and axes lean against walls, dedicated servers resolve sieges while you are away, mounted first-person view is higher, and towns can expand their boundaries with cosmetic smith finishes and an easel paintbrush. Everyone needs Update 15.",
+      "url": "changelog.html#update-15"
+    },
+    {
+      "id": "update-14",
+      "date": "2026-12-24",
+      "kind": "Update",
+      "title": "Supper at Ashcrown and the winter post",
+      "text": "Your present is under the tree in camp. Post a parcel to a friend who is away, take a courier job or put supper on the table at Ashcrown. Three story chapters and Harrow are open. Everyone needs Update 14.",
+      "url": "changelog.html#update-14"
+    },
+    {
+      "id": "update-13-1",
+      "date": "2026-12-23",
+      "kind": "Update",
+      "title": "Your one free character change works now",
+      "text": "The button on the Character page opened the tailor by mistake, so there was no way to pick a people. It opens the whole thing now. If you already used your change on the broken page, you have it back. Works with servers already on Update 13.",
+      "url": "changelog.html#update-13-1"
+    },
+    {
+      "id": "update-13",
+      "date": "2026-12-23",
+      "kind": "Update",
+      "title": "A new castle town, and wolves after dark",
+      "text": "Eight market stalls, houses you can go into, a farm outside the gate, bounty boards, and a good reason to be home by nightfall. Everybody on a server needs this update.",
+      "url": "update-13.html"
+    },
+    {
+      "id": "update-12",
+      "date": "2026-12-23",
+      "kind": "Update",
+      "title": "Update 12 is out, and it's the big one",
+      "text": "Six new peoples to play, wings that work, eight weapons, sieges done again, round towers, cows and sheep, and Tyme's Place. Everybody on a server needs this update.",
+      "url": "update-12.html"
+    },
+    {
+      "id": "update-11-1",
+      "date": "2026-12-23",
+      "kind": "Update",
+      "title": "Load the furnace and walk off",
+      "text": "Furnaces keep working while you're away. Pick exactly how many of something to drop, store or hand over. Tools wear out and break now, and you can make another rusty axe by hand. Friends can see you turn the spit. Works with servers already on Update 11.",
+      "url": "changelog.html#update-11-1"
+    },
+    {
+      "id": "update-11",
+      "date": "2026-12-22",
+      "kind": "Update",
+      "title": "Roofs that fit, and people worth talking to",
+      "text": "Corner roofs, ridges and valleys that join up over a room of any size, and you can stand things at any angle. People in the street have odd things on their minds and small deals to offer. You can break rocks by hand, and hunger no longer kills you. Everybody on a server needs this update.",
+      "url": "changelog.html#update-11"
+    },
+    {
+      "id": "update-10-2",
+      "date": "2026-12-22",
+      "kind": "Update",
+      "title": "An easier first ten minutes",
+      "text": "The game points you to the nearest tree, tells you how much to gather, and then helps you put up your first house. Works with servers already on Update 10.",
+      "url": "changelog.html#update-10-2"
+    },
+    {
+      "id": "update-10-1",
+      "date": "2026-12-22",
+      "kind": "Update",
+      "title": "The tavern has a song now",
+      "text": "Greta's goose song, sung by the whole room once a night. Everyone in the castle and the towns has more to say, and the market, letters, towns and horses have their own sounds. Works with servers already on Update 10.",
+      "url": "changelog.html#update-10-1"
+    },
+    {
+      "id": "update-10",
+      "date": "2026-12-22",
+      "kind": "Update",
+      "title": "Talk, trade and find your friends",
+      "text": "Talk out loud to whoever is near you, split a penny to become friends, and sell things at the Grand Weighhouse while you're offline. Everybody on a server needs this update.",
+      "url": "changelog.html#update-10"
+    },
+    {
+      "id": "update-09-1",
+      "date": "2026-12-22",
+      "kind": "Update",
+      "title": "Better on phones",
+      "text": "The stick follows your thumb, messages stay out of the middle of the screen, and walking up to a town no longer freezes the game. Works with servers already on Update 09.",
+      "url": "changelog.html#update-09-1"
+    },
+    {
+      "id": "update-09",
+      "date": "2026-12-22",
+      "kind": "Update",
+      "title": "Towns you really run",
+      "text": "Found a town, name it, and run it from the cross in the middle. Friends can rule it with you. You can still build anywhere, and a boundary stone keeps other players off your plot. Phones and browsers can join servers now too. Everybody on a server needs this update.",
+      "url": "changelog.html#update-09"
+    },
+    {
+      "id": "update-08-4",
+      "date": "2026-12-22",
+      "kind": "Update",
+      "title": "Voices and music",
+      "text": "Everyone has their own voice now, and keeps it. There are 24 pieces of music while you play, for places, fights and nights, with its own slider. The game is also better at noticing your controller, and tells you if Steam is in the way.",
+      "url": "changelog.html#update-08-4"
+    },
+    {
+      "id": "update-08-3",
+      "date": "2026-12-22",
+      "kind": "Update",
+      "title": "Pick up a controller",
+      "text": "The whole game works from a controller now: every page, building, a belt wheel, and writing without a keyboard. You can feel hits and bites, and change any button. Ladders climb with the stick, on phones too.",
+      "url": "changelog.html#update-08-3"
+    },
+    {
+      "id": "update-08-2",
+      "date": "2026-12-22",
+      "kind": "Update",
+      "title": "Hold it properly",
+      "text": "Fish hang by the tail and flop about. Meat is held by the bone, bottles by the neck, pies on an open palm, and casks and logs in both arms. Your friends can see what you are carrying, too.",
+      "url": "changelog.html#update-08-2"
+    },
+    {
+      "id": "update-08-1",
+      "date": "2026-12-22",
+      "kind": "Update",
+      "title": "Update 08.1",
+      "text": "If the game ever closes by itself, it now offers to send what happened so it can be fixed. In the browser, sneaking with Ctrl no longer closes the tab, and linking your PC and phone connects properly.",
+      "url": "changelog.html#update-08-1"
+    },
+    {
+      "id": "one-game",
+      "date": "2026-12-22",
+      "kind": "New",
+      "title": "One game on your PC and phone",
+      "text": "Link the two with a short code, once, and your own world follows you between them. You can also report bugs on the site now, without an account.",
+      "url": "faq.html"
+    },
+    {
+      "id": "update-08",
+      "date": "2026-12-22",
+      "kind": "Update",
+      "title": "Update 08, and a launcher",
+      "text": "The launcher downloads the game and updates it for you. New in 08: trees that grow back, workbench and furnace menus, a spit you build by hand, beds at the inn, and a jail that holds you.",
+      "url": "changelog.html#update-08"
+    },
+    {
+      "id": "trees",
+      "date": "2026-12-22",
+      "kind": "Play in the browser",
+      "title": "New trees",
+      "text": "The box trees are gone. Trees now have roots, bark, real branches and proper leaves, and the trunk, stump and logs all match. In the browser now, and in the next Windows update.",
+      "url": "play/"
+    },
+    {
+      "id": "browser-night",
+      "date": "2026-12-22",
+      "kind": "Play in the browser",
+      "title": "Stars, a real bar, and an older forest",
+      "text": "New in the browser version: a night sky with stars and a few rare moons, a better camp, fires that burn you, a bar in the inn, dogs you can train, and giant tree stumps. It also updates itself now.",
+      "url": "play/"
+    },
+    {
+      "id": "phone-build",
+      "date": "2026-12-22",
+      "kind": "Play in the browser",
+      "title": "The phone version works now",
+      "text": "New touch controls and menus, and it runs about four times faster in testing. Single-player only.",
+      "url": "play/"
+    },
+    {
+      "id": "roadmap",
+      "date": "2026-12-22",
+      "kind": "Roadmap",
+      "title": "The roadmap is up",
+      "text": "It's a small 3D valley. Solid means it's in the game, see-through means it's planned. There's a normal list too.",
+      "url": "roadmap/"
+    },
+    {
+      "id": "update-07",
+      "date": "2026-12-22",
+      "kind": "Update",
+      "title": "Update 07, and a new name",
+      "text": "Castle World is now Ash & Bell. A palace you can walk through, taverns, brewing, better fighting, and servers you run yourself.",
+      "url": "changelog.html#update-07"
+    },
+    {
+      "id": "update-05",
+      "date": "2026-12-21",
+      "kind": "Update",
+      "title": "Update 05",
+      "text": "Town councils, watch duty and raids, five great houses, a six-layer mine, dams, and a very large flying machine.",
+      "url": "changelog.html#update-05"
+    }
+  ],
+  "latest": "0.19.0"
+}
