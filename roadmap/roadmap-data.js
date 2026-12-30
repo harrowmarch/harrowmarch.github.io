@@ -6,18 +6,43 @@
    fresh: true  marks something that arrives with the next update rather than the last public download.
    A new area with a new id gets a plain signpost until someone builds it a landmark in valley.js. */
 window.ROADMAP = {
-  updated: '26 December 2026',
+  updated: '30 December 2026',
   next: '', // name of the coming update, e.g. 'Co-op Update 08'; needed as soon as any line is marked fresh
   play: 'https://harrowmarch.github.io/download.html',
   areas: [
     {id: 'hold', name: 'Ashcrown Hold', status: 'done', hook: 'The bell went quiet, the grey blight came back, and you turned up with an axe.', items: [
-      ['done', 'The main story: three stolen embers, three shrines, one very large bell'],
+      ['done', 'The main story: three stolen embers, three shrines, one very large bell, and four chapters of what comes after'],
+      ['done', 'Chapter four, Who Opened the Door: ask questions, look for proof, and be careful who you accuse'],
+      ['plan', 'The rest of the story, towards forty hours and more'],
       ['done', 'A castle you can walk all over, with a working drawbridge, portcullis and gate'],
       ['done', 'Sieges by the Ashen Pact, with a battering ram and a trebuchet'],
       ['done', 'The gate shuts and the bridge goes up. They rope it, haul it down and push the ram up by hand'],
       ['done', 'Five paths to follow: warrior, thief, assassin, ranger and warden'],
       ['done', 'A walk-through palace: great hall, throne, war room, cellars, and a court wizard called Pell the Adequate'],
       ['done', 'The Bell of Ash itself, newly cast in bronze, with three cups waiting for the embers']]},
+    {id: 'lands', name: 'Over the Edge', status: 'done', hook: 'Seven lands round the valley. Each of them has a reason not to go.', items: [
+      ['done', 'Harrow, under the ash, and the Ash Mother, who is made of the houses that burned'],
+      ['done', 'Crownhallow, the capital, with shops, inns, a palace and an arena'],
+      ['done', 'The Skarn, and Old Skarra, asleep round her eggs'],
+      ['done', 'The Drowned Coast: a tide that really goes out, and Merrow, a harbour city on stilts'],
+      ['done', 'Highcold: snow, a town hung in a gorge, and somebody very big who would like a hat'],
+      ['done', 'The Underbough: a wood so thick there is no sky, with lights in it that lie'],
+      ['done', 'The Red Cut: canyons, thirst, and a giant nobody ever told to stop work'],
+      ['done', 'A printed map of all of it, to put on a wall']]},
+    {id: 'dragons', name: 'Old Skarra’s Nest', status: 'done', hook: 'She was asleep. That was the good part.', items: [
+      ['done', 'Take an egg from under her, by being very quiet or very quick'],
+      ['done', 'Hatch it, feed it and bring it up. They all come out different'],
+      ['done', 'Ride it, fly it, and fight from its back'],
+      ['done', 'Breed two and see what you get']]},
+    {id: 'war', name: 'Banners', status: 'done', hook: 'You and your friends disagreed. Now there are flags.', items: [
+      ['done', 'Factions to join, with work, ranks and rivals'],
+      ['done', 'Wars between players’ towns, agreed by both sides'],
+      ['done', 'Parties, so your friends are on the map and get the credit too'],
+      ['done', 'The Oval: fight, joust, or settle something in front of a crowd']]},
+    {id: 'headset', name: 'The Helmet', status: 'now', hook: 'You have hands. Try not to look at them all day.', items: [
+      ['done', 'Play in VR from a PC, with your own arms and all ten fingers, in the same world as people who aren’t'],
+      ['now', 'A version that runs on the headset by itself'],
+      ['now', 'More time on real headsets. It still has rough edges']]},
     {id: 'yard', name: 'The Training Yard', status: 'done', hook: 'Hit things properly, or be hit properly.', items: [
       ['done', 'Swords, axes, maces, spears, daggers, bows and shields'],
       ['done', 'Eight big weapons: flail, quarterstaff, halberd, greatsword, greataxe, maul and two crossbows'],
@@ -30,6 +55,8 @@ window.ROADMAP = {
       ['done', 'A council, five quarrelling factions, spies, fevers and festivals'],
       ['done', 'Watch duty, walls and raids with real losses'],
       ['done', 'Marry, raise an heir and hand the town on'],
+      ['done', 'People who can die, and are buried and missed'],
+      ['done', 'Drag people’s cards onto the work you want done'],
       ['done', 'Vote on town laws at the council'],
       ['done', 'Towns with better houses, upper floors, halls, temples and markets'],
       ['idea', 'A family crypt, a written family history and heirlooms to hand down']]},
@@ -37,6 +64,8 @@ window.ROADMAP = {
       ['done', 'Trading, caravans and prices that change with the valley'],
       ['done', 'A night market and ten feasts through the year'],
       ['done', 'Farming, fishing and running your own business'],
+      ['done', 'Fields as big as you like, hoed, sown and picked by the row'],
+      ['done', 'Play a lute, a fiddle, a flute, a harp or a drum, badly at first'],
       ['done', 'Murmuring taverns, dripping caves and people who talk out loud, some of them sensibly'],
       ['done', 'A tavern you can walk into, sit down in and regret'],
       ['done', 'Tyme’s Place: a show house with dancers, a band, a bar and a table behind a rope'],
@@ -75,6 +104,7 @@ window.ROADMAP = {
       ['done', 'A loyal wolfhound who follows, stays or guards'],
       ['done', 'Hens, coops, eggs and chicks'],
       ['done', 'Cows, sheep and goats, with milk, wool, cheese and calves'],
+      ['done', 'Horses you breed, foals you raise, and an ox that keeps you warm'],
       ['done', 'Rabbits, foxes, bears, mountain goats, crows and ducks out in the wild'],
       ['done', 'New models and riding seats, with feet that find the slope']]},
     {id: 'ferry', name: 'The Ferry Landing', status: 'now', hook: 'Playing together. The ferry no longer waits for the host.', items: [
@@ -84,15 +114,17 @@ window.ROADMAP = {
       ['done', 'Join from a phone or a browser, with nothing to install'],
       ['done', 'Found a town with a friend, rule it together, and mark your land so nobody builds a pigsty on it'],
       ['now', 'Making the phone version run smoothly, and proving servers with more people on them']]},
-    {id: 'boatyard', name: 'The Boatyard', status: 'plan', hook: 'There is a drawing. There is some string. There is no boat.', items: [
-      ['plan', 'Boats you build, then build on'],
+    {id: 'boatyard', name: 'The Boatyard', status: 'now', hook: 'There is a raft. It leans.', items: [
+      ['done', 'A raft you build, load with friends and scull from the back, on real waves'],
+      ['plan', 'Proper boats, and building on them'],
       ['plan', 'Horse-drawn carts and wagons']]},
     {id: 'survey', name: "The Surveyor's Field", status: 'plan', hook: 'Pegged out, argued over, not dug yet.', items: [
       ['done', 'First steps for new arrivals, up to a roof of your own'],
-      ['plan', 'A simple world editor'],
+      ['now', 'A world editor. We use it ourselves. It isn’t ready for anybody else yet'],
       ['done', 'Breeding and raising farm animals from young'],
       ['done', 'Music out in the world']]},
-    {id: 'trouble', name: 'Trouble in the Valley', status: 'plan', hook: 'The wolves ate the sheep. Now a pie costs more than a sword.', items: [
+    {id: 'trouble', name: 'Trouble in the Valley', status: 'now', hook: 'The wolves ate the sheep. Now a pie costs more than a sword.', items: [
+      ['done', 'Eight kinds of trouble that people really have, from a feud to a thief to a missing parent, and more than one way to settle each'],
       ['plan', 'Droughts, wolf packs, mine collapses and robbed caravans that change what things cost'],
       ['plan', 'Every village has its own fortunes. Help one and it grows. Ignore it and it rots'],
       ['plan', 'Shop shelves that show what is really in stock'],
@@ -101,10 +133,11 @@ window.ROADMAP = {
       ['plan', 'Name your own gear and engrave it'],
       ['plan', 'Good things remember who made them, who carried them and what they did'],
       ['plan', 'Use an ordinary axe for long enough and it becomes a famous one']]},
-    {id: 'memories', name: 'Long Memories', status: 'plan', hook: 'You stole one hen. One. Three weeks ago.', items: [
-      ['plan', 'People remember who helped them, who robbed them and who hurt their family'],
+    {id: 'memories', name: 'Long Memories', status: 'now', hook: 'You stole one hen. One. Three weeks ago.', items: [
+      ['done', 'People remember who helped them, who robbed them and who hurt their family'],
       ['plan', 'Names you earn and then have to answer to: the Honest Merchant, the Escaped Convict, the Chicken Thief'],
-      ['plan', 'Friendships, debts and feuds that last']]},
+      ['done', 'Friendships and feuds between them that last'],
+      ['done', 'Hurt somebody in a town and the town turns on you until you put it right']]},
     {id: 'together', name: 'Better Together', status: 'plan', hook: 'Many hands make light work. Two hands make an argument.', items: [
       ['plan', 'Side jobs that pay everyone who helped'],
       ['plan', 'Pick up a hurt friend and carry them out'],
@@ -169,9 +202,10 @@ window.ROADMAP = {
       ['idea', 'Odd days: low gravity, or everyone’s hat is a hen. Gone by dusk'],
       ['idea', 'Haunt your friends as a ghost until they revive you'],
       ['idea', 'Trial by idiot: a friend must defend you in court'],
-      ['idea', 'Village games: cheese rolling, jousting and a serious egg race']]},
-    {id: 'underworld', name: 'The Wrong Cellar', status: 'idea', hook: 'You took the second door on the left. Everyone is looking at you.', items: [
-      ['idea', 'A fighting ring under the tavern, with bets in game coin'],
+      ['idea', 'Village games: cheese rolling and a serious egg race']]},
+    {id: 'underworld', name: 'The Wrong Cellar', status: 'done', hook: 'You took the second door on the left. Everyone is looking at you.', items: [
+      ['done', 'A cellar with a red lamp over the door. You have to find out how to knock'],
+      ['done', 'Cells you get dragged to, if the Watch want you badly enough'],
       ['idea', 'Break your friends out of gaol'],
       ['idea', 'Jobs to steal one particular thing from one particular person'],
       ['idea', 'Or take a guard’s wage and arrest the lot of them']]},
