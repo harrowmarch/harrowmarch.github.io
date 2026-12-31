@@ -114,10 +114,11 @@ window.ROADMAP = {
       ['done', 'Join from a phone or a browser, with nothing to install'],
       ['done', 'Found a town with a friend, rule it together, and mark your land so nobody builds a pigsty on it'],
       ['now', 'Making the phone version run smoothly, and proving servers with more people on them']]},
-    {id: 'boatyard', name: 'The Boatyard', status: 'now', hook: 'There is a raft. It leans.', items: [
+    {id: 'boatyard', name: 'The Boatyard', status: 'now', hook: 'There is a rowing boat now. It leaks less.', items: [
       ['done', 'A raft you build, load with friends and scull from the back, on real waves'],
       ['plan', 'Proper boats, and building on them'],
-      ['plan', 'Horse-drawn carts and wagons']]},
+      ['done', 'Horse-drawn carts and wagons, to drive, live in or sell from'],
+      ['done', 'A rowing boat you build plank by plank']]},
     {id: 'survey', name: "The Surveyor's Field", status: 'plan', hook: 'Pegged out, argued over, not dug yet.', items: [
       ['done', 'First steps for new arrivals, up to a roof of your own'],
       ['now', 'A world editor. We use it ourselves. It isn’t ready for anybody else yet'],
