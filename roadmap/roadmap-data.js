@@ -8,7 +8,7 @@
 window.ROADMAP = {
   updated: '30 December 2026',
   next: '', // name of the coming update, e.g. 'Co-op Update 08'; needed as soon as any line is marked fresh
-  play: 'https://harrowmarch.github.io/download.html',
+  play: '../download.html',
   areas: [
     {id: 'hold', name: 'Ashcrown Hold', status: 'done', hook: 'The bell went quiet, the grey blight came back, and you turned up with an axe.', items: [
       ['done', 'The main story: three stolen embers, three shrines, one very large bell, and four chapters of what comes after'],
@@ -116,7 +116,8 @@ window.ROADMAP = {
       ['now', 'Making the phone version run smoothly, and proving servers with more people on them']]},
     {id: 'boatyard', name: 'The Boatyard', status: 'now', hook: 'There is a rowing boat now. It leaks less.', items: [
       ['done', 'A raft you build, load with friends and scull from the back, on real waves'],
-      ['plan', 'Proper boats, and building on them'],
+      ['done', 'Boat houses: build on the deck, tie them into a village, and get them back when they sink'],
+      ['plan', 'Sails, proper ships and a bigger sea'],
       ['done', 'Horse-drawn carts and wagons, to drive, live in or sell from'],
       ['done', 'A rowing boat you build plank by plank']]},
     {id: 'survey', name: "The Surveyor's Field", status: 'plan', hook: 'Pegged out, argued over, not dug yet.', items: [

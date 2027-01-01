@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://harrowmarch.github.io/sitemap.xml
+Sitemap: https://harrowmarch.com/sitemap.xml
